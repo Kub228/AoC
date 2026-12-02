@@ -1,17 +1,13 @@
 with open("day2\\day2.txt") as f:
   s=[x for x in f.read().strip('\n')]
 
-
 # s='roygbvroygbvroygbv'
 p='roygbv'
 field=[x for x in p]
 s=[x for x in s]
 
-
 curr=0
 i=0
-
-
 
 def part1():
     global curr, i
@@ -27,7 +23,6 @@ def part1():
         i+=1
 
     print('pt1:',ans)
-
 
 def part2():
     global curr
