@@ -1,0 +1,30 @@
+DAY 4 - PART 1 (ZADANIE V SKRATKE)
+
+VSTUP:
+Zoznam ciarovych kodov (kazdy riadok = jeden kod).
+Kody obsahuju farby (r, o, y, g, b, v) a necitatelne miesta (?).
+
+AKO FUNGUJE TLACIAREN:
+
+* Zadas jej kratky vzor (postupnost farieb) dlzky L.
+* Tlaciaren tento vzor opakuje dookola, kym nevytlaci cely kod.
+* Ak na konci nieco precnieva, automaticky to oreze.
+* Vytlaceny kod musi sediet na vsetkych znamych pismenach.
+* Na mieste otaznika (?) moze byt akakolvek farba.
+
+CIEL:
+Pre kazdy riadok zvlast najst NAJMENSIU moznu dlzku vzoru L,
+ktorym sa da dany kod vytlacit.
+
+VYSTUP:
+Sucet tychto minimalnych dlzok L za vsetky riadky dokopy.
+
+PRIKLADY (na testovanie):
+rgbrgbrgbr  -> vzor "rgb"   -> 3
+?rv         -> vzor "vr"    -> 2 (vytlaci "vrv")
+o??v???y    -> vzor "ovyvo" -> 5 (vytlaci "ovyvoovy")
+??bg?v??    -> vzor "bvbg"  -> 4 (vytlaci "bvbgbvbg")
+??b?????    -> vzor "b"     -> 1 (vytlaci "bbbbbbbb")
+???         -> vzor "r"     -> 1 (vytlaci "rrr")
+
+Vysledok pre tento priklad: 3 + 2 + 5 + 4 + 1 + 1 = 16
