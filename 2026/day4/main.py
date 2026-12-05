@@ -1,4 +1,4 @@
-with open("day4\\day4.txt") as f:
+with open("2026\day4\day4.txt") as f:
     bars=f.read().splitlines()
 
 # bars='''rgbrgbrgbr
