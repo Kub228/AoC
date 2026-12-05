@@ -9,7 +9,11 @@
 # print(f"Time for one calculation: {execution_time:.9f} seconds")
 
 
-a = [1, 2, 3, 4, 5]
-b = [3, 4, 5, 6, 7]
-res = list(set(a).union(set(b)))
-print(res)
+# a = [1, 2, 3, 4, 5]
+# b = [3, 4, 5, 6, 7]
+# res = list(set(a).union(set(b)))
+# print(res)
+
+a = 'abc'
+a = list(a)
+print(a)
